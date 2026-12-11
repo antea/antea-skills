@@ -1,8 +1,143 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.lookFeel&quot;
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="69618e9d-62be-4556-a926-51d33e555116" name="Changes" comment="Add IntelliJ project configuration&#10;&#10;Configure the project module, JDK 25, Antea code style, and Git integration; ignore local IDE and datasource files.">
+      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0293402539188201" />
+      <entry key="MS500" value="1.9219698257078361" />
+      <entry key="S2" value="3.533671706669867" />
+      <entry key="S5" value="6.291050119538463" />
+      <entry key="S10" value="10.968409404319392" />
+      <entry key="S30" value="20.515257366661274" />
+      <entry key="S60" value="25.00045063936501" />
+      <entry key="M2" value="27.778667105342787" />
+      <entry key="M5" value="29.653477750906827" />
+      <entry key="M10" value="30.31664005510836" />
+      <entry key="M15" value="30.542149126382963" />
+      <entry key="M30" value="30.769927301747884" />
+      <entry key="H1" value="30.884675235030684" />
+      <entry key="H2" value="30.942265312454012" />
+      <entry key="H4" value="30.971114554758824" />
+      <entry key="D1" value="30.99518324289147" />
+      <entry key="W1" value="30.999311830191626" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.0013821142328807" />
+      <entry key="MS500" value="1.9120098187667656" />
+      <entry key="S2" value="3.5287962921668146" />
+      <entry key="S5" value="6.287447960333348" />
+      <entry key="S10" value="10.965274190313174" />
+      <entry key="S30" value="20.513297153433186" />
+      <entry key="S60" value="24.999253112619087" />
+      <entry key="M2" value="27.778000686101556" />
+      <entry key="M5" value="29.65319287183566" />
+      <entry key="M10" value="30.316494372570375" />
+      <entry key="M15" value="30.54205126915946" />
+      <entry key="M30" value="30.769878001583276" />
+      <entry key="H1" value="30.88465049134332" />
+      <entry key="H2" value="30.942252917118868" />
+      <entry key="H4" value="30.971108351207064" />
+      <entry key="D1" value="30.995182208147966" />
+      <entry key="W1" value="30.999311682351074" />
+    </decayedShown>
+  </component>
+  <component name="ProjectCodeStyleSettingsMigration">
+    <option name="version" value="2" />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 8,
+  "fromUser": false
+}]]></component>
+  <component name="ProjectId" id="3NLaK6GrPsdNvzLOaD9J5Hf8Z9f" />
+  <component name="ProjectViewState">
+    <option name="abbreviatePackageNames" value="true" />
+    <option name="compactDirectories" value="true" />
+    <option name="flattenModules" value="true" />
+    <option name="showLibraryContents" value="true" />
+    <option name="showVisibilityIcons" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "main",
+    "last_opened_file_path": "/Users/russo.federico/Progetti/antea-skills",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "preferences.lookFeel"
   }
-}</component>
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-20b81b3600b3-intellij.indexing.shared.core-IU-263.8311.190" />
+        <option value="bundled-js-predefined-d6986cc7102b-9f26556bf277-JavaScript-IU-263.8311.190" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="69618e9d-62be-4556-a926-51d33e555116" name="Changes" comment="" />
+      <created>1797028734902</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1797028734902</updated>
+    </task>
+    <task id="LOCAL-00001" summary="Add IntelliJ project configuration&#10;&#10;Configure the project module, JDK 25, Antea code style, and Git integration; ignore local IDE and datasource files.">
+      <option name="closed" value="true" />
+      <created>1797028806760</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1797028806760</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Add IntelliJ project configuration&#10;&#10;Configure the project module, JDK 25, Antea code style, and Git integration; ignore local IDE and datasource files." />
+    <option name="LAST_COMMIT_MESSAGE" value="Add IntelliJ project configuration&#10;&#10;Configure the project module, JDK 25, Antea code style, and Git integration; ignore local IDE and datasource files." />
+  </component>
 </project>
