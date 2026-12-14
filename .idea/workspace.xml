@@ -5,9 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="69618e9d-62be-4556-a926-51d33e555116" name="Changes" comment="Add README for Antea Skill library&#10;&#10;Describe the repository’s IDE skills and update IntelliJ workspace project metadata.">
-      <change afterPath="$PROJECT_DIR$/read-specifications/SKILL.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/antea_specifications/SKILL.md" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -20,25 +18,37 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;federico-russo&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/antea/antea-skills.git&quot;,
+    &quot;accountId&quot;: &quot;a57f4de8-5047-4de9-94c5-0b4f7b0854eb&quot;
+  }
+}</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0000000000025724" />
-      <entry key="MS500" value="1.0048091578646285" />
-      <entry key="S2" value="1.263340258988709" />
-      <entry key="S5" value="1.5864174746159394" />
-      <entry key="S10" value="1.7657789985472858" />
-      <entry key="S30" value="1.9152486639192912" />
-      <entry key="S60" value="2.0473722627129978" />
-      <entry key="M2" value="3.422796072852892" />
-      <entry key="M5" value="9.592498463318504" />
-      <entry key="M10" value="15.217592559938607" />
-      <entry key="M15" value="17.89856793948916" />
-      <entry key="M30" value="21.122666935964062" />
-      <entry key="H1" value="22.97197411377856" />
-      <entry key="H2" value="23.962604574117908" />
-      <entry key="H4" value="24.47683257453798" />
-      <entry key="D1" value="30.836991179022327" />
-      <entry key="W1" value="49.460918599708606" />
+      <entry key="MS100" value="1.0000024479406535" />
+      <entry key="MS500" value="1.078401302070003" />
+      <entry key="S2" value="2.2244891968602385" />
+      <entry key="S5" value="4.760497271798275" />
+      <entry key="S10" value="7.582466145684816" />
+      <entry key="S30" value="13.189450946643747" />
+      <entry key="S60" value="19.11015972638174" />
+      <entry key="M2" value="30.27873612936862" />
+      <entry key="M5" value="52.09283684528139" />
+      <entry key="M10" value="68.62208649259273" />
+      <entry key="M15" value="76.48661720281672" />
+      <entry key="M30" value="86.10470768015469" />
+      <entry key="H1" value="91.72863684637223" />
+      <entry key="H2" value="94.77785249352138" />
+      <entry key="H4" value="96.36805883059623" />
+      <entry key="D1" value="103.63361838757604" />
+      <entry key="W1" value="122.42452758271352" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -60,32 +70,32 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.952637998046405" />
-      <entry key="MS500" value="0.9951121942481383" />
-      <entry key="S2" value="1.260370152536381" />
-      <entry key="S5" value="1.5849599737127682" />
-      <entry key="S10" value="1.7649755008971508" />
-      <entry key="S30" value="1.9149600893139729" />
-      <entry key="S60" value="2.047221094553507" />
-      <entry key="M2" value="3.4226898536770225" />
-      <entry key="M5" value="9.592401385605651" />
-      <entry key="M10" value="15.217519144539256" />
-      <entry key="M15" value="17.898511091463167" />
-      <entry key="M30" value="21.12263375894132" />
-      <entry key="H1" value="22.971956162093257" />
-      <entry key="H2" value="23.96259523315944" />
-      <entry key="H4" value="24.47682780926948" />
-      <entry key="D1" value="30.836990173648264" />
-      <entry key="W1" value="49.46091836729215" />
+      <entry key="MS100" value="0.9726573284138731" />
+      <entry key="MS500" value="1.0724387483074962" />
+      <entry key="S2" value="2.2214300804961318" />
+      <entry key="S5" value="4.757865916861908" />
+      <entry key="S10" value="7.5803419833151295" />
+      <entry key="S30" value="13.188181671326756" />
+      <entry key="S60" value="19.10922196769859" />
+      <entry key="M2" value="30.277970421024918" />
+      <entry key="M5" value="52.09229756686599" />
+      <entry key="M10" value="68.62173096339764" />
+      <entry key="M15" value="76.4863534155441" />
+      <entry key="M30" value="86.10455959178125" />
+      <entry key="H1" value="91.7285581059518" />
+      <entry key="H2" value="94.77781185551513" />
+      <entry key="H4" value="96.36803818171578" />
+      <entry key="D1" value="103.63361470198618" />
+      <entry key="W1" value="122.42452696654604" />
     </decayedShown>
   </component>
   <component name="ProjectCodeStyleSettingsMigration">
     <option name="version" value="2" />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 8,
-  "fromUser": false
-}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8,
+  &quot;fromUser&quot;: false
+}</component>
   <component name="ProjectId" id="3NLaK6GrPsdNvzLOaD9J5Hf8Z9f" />
   <component name="ProjectViewState">
     <option name="abbreviatePackageNames" value="true" />
@@ -94,18 +104,18 @@
     <option name="showLibraryContents" value="true" />
     <option name="showVisibilityIcons" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "git-widget-placeholder": "main",
-    "last_opened_file_path": "/Users/russo.federico/Progetti/antea-skills",
-    "nodejs_package_manager_path": "npm",
-    "settings.editor.selected.configurable": "preferences.lookFeel"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/Users/russo.federico/Progetti/antea-skills&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;com.intellij.aiagentextensions.skills.settings&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$" />
