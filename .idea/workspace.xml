@@ -1,12 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AgentSessionsTreeProjectOrder"><![CDATA[{}]]></component>
   <component name="AutoImportSettings">
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="69618e9d-62be-4556-a926-51d33e555116" name="Changes" comment="Add README for Antea Skill library&#10;&#10;Describe the repository’s IDE skills and update IntelliJ workspace project metadata.">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-    </list>
+    <list default="true" id="69618e9d-62be-4556-a926-51d33e555116" name="Changes" comment="Add code review skill&#10;&#10;Update IntelliJ workspace metadata." />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -32,23 +31,23 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0000024479406535" />
-      <entry key="MS500" value="1.078401302070003" />
-      <entry key="S2" value="2.2244891968602385" />
-      <entry key="S5" value="4.760497271798275" />
-      <entry key="S10" value="7.582466145684816" />
-      <entry key="S30" value="13.189450946643747" />
-      <entry key="S60" value="19.11015972638174" />
-      <entry key="M2" value="30.27873612936862" />
-      <entry key="M5" value="52.09283684528139" />
-      <entry key="M10" value="68.62208649259273" />
-      <entry key="M15" value="76.48661720281672" />
-      <entry key="M30" value="86.10470768015469" />
-      <entry key="H1" value="91.72863684637223" />
-      <entry key="H2" value="94.77785249352138" />
-      <entry key="H4" value="96.36805883059623" />
-      <entry key="D1" value="103.63361838757604" />
-      <entry key="W1" value="122.42452758271352" />
+      <entry key="MS100" value="1.3619766673391025" />
+      <entry key="MS500" value="2.844886355720438" />
+      <entry key="S2" value="3.646866980900665" />
+      <entry key="S5" value="3.8530639755571747" />
+      <entry key="S10" value="4.003523321433294" />
+      <entry key="S30" value="6.8472683097697224" />
+      <entry key="S60" value="12.905572946137092" />
+      <entry key="M2" value="24.67813356375136" />
+      <entry key="M5" value="48.725577321749185" />
+      <entry key="M10" value="67.58527168914003" />
+      <entry key="M15" value="76.69668097673733" />
+      <entry key="M30" value="87.94441342563327" />
+      <entry key="H1" value="94.57064705036788" />
+      <entry key="H2" value="98.17771494255746" />
+      <entry key="H4" value="100.06247196370006" />
+      <entry key="D1" value="107.57877552730274" />
+      <entry key="W1" value="126.41527042539845" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -70,23 +69,23 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9726573284138731" />
-      <entry key="MS500" value="1.0724387483074962" />
-      <entry key="S2" value="2.2214300804961318" />
-      <entry key="S5" value="4.757865916861908" />
-      <entry key="S10" value="7.5803419833151295" />
-      <entry key="S30" value="13.188181671326756" />
-      <entry key="S60" value="19.10922196769859" />
-      <entry key="M2" value="30.277970421024918" />
-      <entry key="M5" value="52.09229756686599" />
-      <entry key="M10" value="68.62173096339764" />
-      <entry key="M15" value="76.4863534155441" />
-      <entry key="M30" value="86.10455959178125" />
-      <entry key="H1" value="91.7285581059518" />
-      <entry key="H2" value="94.77781185551513" />
-      <entry key="H4" value="96.36803818171578" />
-      <entry key="D1" value="103.63361470198618" />
-      <entry key="W1" value="122.42452696654604" />
+      <entry key="MS100" value="1.3268551298319613" />
+      <entry key="MS500" value="2.80531473264005" />
+      <entry key="S2" value="3.632732639457738" />
+      <entry key="S5" value="3.846987010828585" />
+      <entry key="S10" value="4.000388917706806" />
+      <entry key="S30" value="6.845937574089908" />
+      <entry key="S60" value="12.904606040604127" />
+      <entry key="M2" value="24.677345309515207" />
+      <entry key="M5" value="48.725008087844365" />
+      <entry key="M10" value="67.58488912908992" />
+      <entry key="M15" value="76.69639483927962" />
+      <entry key="M30" value="87.94425134056111" />
+      <entry key="H1" value="94.57056044750527" />
+      <entry key="H2" value="98.17767013353583" />
+      <entry key="H4" value="100.06244916610368" />
+      <entry key="D1" value="107.57877147462732" />
+      <entry key="W1" value="126.41526975655806" />
     </decayedShown>
   </component>
   <component name="ProjectCodeStyleSettingsMigration">
@@ -153,7 +152,15 @@
       <option name="project" value="LOCAL" />
       <updated>1797028877637</updated>
     </task>
-    <option name="localTasksCounter" value="3" />
+    <task id="LOCAL-00003" summary="Add code review skill&#10;&#10;Update IntelliJ workspace metadata.">
+      <option name="closed" value="true" />
+      <created>1797282911023</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1797282911023</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -162,6 +169,7 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Add IntelliJ project configuration&#10;&#10;Configure the project module, JDK 25, Antea code style, and Git integration; ignore local IDE and datasource files." />
     <MESSAGE value="Add README for Antea Skill library&#10;&#10;Describe the repository’s IDE skills and update IntelliJ workspace project metadata." />
-    <option name="LAST_COMMIT_MESSAGE" value="Add README for Antea Skill library&#10;&#10;Describe the repository’s IDE skills and update IntelliJ workspace project metadata." />
+    <MESSAGE value="Add code review skill&#10;&#10;Update IntelliJ workspace metadata." />
+    <option name="LAST_COMMIT_MESSAGE" value="Add code review skill&#10;&#10;Update IntelliJ workspace metadata." />
   </component>
 </project>
