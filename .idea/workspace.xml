@@ -1,11 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
-  <component name="AgentSessionsTreeProjectOrder"><![CDATA[{}]]></component>
+  <component name="AgentSessionsTreeProjectOrder">{}</component>
   <component name="AutoImportSettings">
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="69618e9d-62be-4556-a926-51d33e555116" name="Changes" comment="Add code review skill&#10;&#10;Update IntelliJ workspace metadata." />
+    <list default="true" id="69618e9d-62be-4556-a926-51d33e555116" name="Changes" comment="Refine code review skill">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -31,23 +33,23 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.3619766673391025" />
-      <entry key="MS500" value="2.844886355720438" />
-      <entry key="S2" value="3.646866980900665" />
-      <entry key="S5" value="3.8530639755571747" />
-      <entry key="S10" value="4.003523321433294" />
-      <entry key="S30" value="6.8472683097697224" />
-      <entry key="S60" value="12.905572946137092" />
-      <entry key="M2" value="24.67813356375136" />
-      <entry key="M5" value="48.725577321749185" />
-      <entry key="M10" value="67.58527168914003" />
-      <entry key="M15" value="76.69668097673733" />
-      <entry key="M30" value="87.94441342563327" />
-      <entry key="H1" value="94.57064705036788" />
-      <entry key="H2" value="98.17771494255746" />
-      <entry key="H4" value="100.06247196370006" />
-      <entry key="D1" value="107.57877552730274" />
-      <entry key="W1" value="126.41527042539845" />
+      <entry key="MS100" value="1.0032149900655172" />
+      <entry key="MS500" value="1.5083724795488482" />
+      <entry key="S2" value="3.0512932148970453" />
+      <entry key="S5" value="5.72502672547977" />
+      <entry key="S10" value="11.004635438502529" />
+      <entry key="S30" value="28.053782639749432" />
+      <entry key="S60" value="43.41946887545383" />
+      <entry key="M2" value="62.61750514070153" />
+      <entry key="M5" value="94.9691915182498" />
+      <entry key="M10" value="119.56773342690897" />
+      <entry key="M15" value="131.496151019592" />
+      <entry key="M30" value="146.31333703661923" />
+      <entry key="H1" value="155.09802942528094" />
+      <entry key="H2" value="159.89854000411455" />
+      <entry key="H4" value="162.41167094549368" />
+      <entry key="D1" value="170.463632157741" />
+      <entry key="W1" value="189.39650127348588" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -69,23 +71,23 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.3268551298319613" />
-      <entry key="MS500" value="2.80531473264005" />
-      <entry key="S2" value="3.632732639457738" />
-      <entry key="S5" value="3.846987010828585" />
-      <entry key="S10" value="4.000388917706806" />
-      <entry key="S30" value="6.845937574089908" />
-      <entry key="S60" value="12.904606040604127" />
-      <entry key="M2" value="24.677345309515207" />
-      <entry key="M5" value="48.725008087844365" />
-      <entry key="M10" value="67.58488912908992" />
-      <entry key="M15" value="76.69639483927962" />
-      <entry key="M30" value="87.94425134056111" />
-      <entry key="H1" value="94.57056044750527" />
-      <entry key="H2" value="98.17767013353583" />
-      <entry key="H4" value="100.06244916610368" />
-      <entry key="D1" value="107.57877147462732" />
-      <entry key="W1" value="126.41526975655806" />
+      <entry key="MS100" value="0.9757820227984069" />
+      <entry key="MS500" value="1.4999775719405508" />
+      <entry key="S2" value="3.0468784194887597" />
+      <entry key="S5" value="5.721674195015879" />
+      <entry key="S10" value="11.001390442395206" />
+      <entry key="S30" value="28.050870980426943" />
+      <entry key="S60" value="43.41712613654134" />
+      <entry key="M2" value="62.615782720966905" />
+      <entry key="M5" value="94.96814303209986" />
+      <entry key="M10" value="119.56707695753981" />
+      <entry key="M15" value="131.4956714097306" />
+      <entry key="M30" value="146.31307146579604" />
+      <entry key="H1" value="155.09788907005313" />
+      <entry key="H2" value="159.89846776782514" />
+      <entry key="H4" value="162.41163428977723" />
+      <entry key="D1" value="170.4636257748785" />
+      <entry key="W1" value="189.39650027123736" />
     </decayedShown>
   </component>
   <component name="ProjectCodeStyleSettingsMigration">
@@ -112,7 +114,7 @@
     &quot;git-widget-placeholder&quot;: &quot;main&quot;,
     &quot;last_opened_file_path&quot;: &quot;/Users/russo.federico/Progetti/antea-skills&quot;,
     &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;com.intellij.aiagentextensions.skills.settings&quot;
+    &quot;settings.editor.selected.configurable&quot;: &quot;com.intellij.air.settings.mcpServers&quot;
   }
 }</component>
   <component name="RecentsManager">
@@ -160,7 +162,15 @@
       <option name="project" value="LOCAL" />
       <updated>1797282911023</updated>
     </task>
-    <option name="localTasksCounter" value="4" />
+    <task id="LOCAL-00004" summary="Refine code review skill">
+      <option name="closed" value="true" />
+      <created>1797369509843</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1797369509843</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -170,6 +180,7 @@
     <MESSAGE value="Add IntelliJ project configuration&#10;&#10;Configure the project module, JDK 25, Antea code style, and Git integration; ignore local IDE and datasource files." />
     <MESSAGE value="Add README for Antea Skill library&#10;&#10;Describe the repository’s IDE skills and update IntelliJ workspace project metadata." />
     <MESSAGE value="Add code review skill&#10;&#10;Update IntelliJ workspace metadata." />
-    <option name="LAST_COMMIT_MESSAGE" value="Add code review skill&#10;&#10;Update IntelliJ workspace metadata." />
+    <MESSAGE value="Refine code review skill" />
+    <option name="LAST_COMMIT_MESSAGE" value="Refine code review skill" />
   </component>
 </project>
